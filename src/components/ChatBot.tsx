@@ -238,7 +238,7 @@ Once you reach out, I'll personally guide you through every step.`,
 📱 **WhatsApp:** +20 1118777654 (click the green button on the bottom left!)
 📝 **Contact Form:** Available on the Contact page
 
-I'm based in Egypt and work remotely with clients worldwide! 🌍`,
+I'm based in Cairo, Egypt, and work remotely with clients worldwide! 🌍`,
   
   whatsapp: `To reach me on WhatsApp:
 
@@ -302,7 +302,7 @@ I'll transform your outdated site into something amazing!`,
   
   remote: `Yes, I work **100% remotely** with clients worldwide! 🌍
 
-Based in Egypt, I collaborate with clients across different time zones through:
+Based in Cairo, Egypt, I collaborate with clients across different time zones through:
 • Video calls
 • WhatsApp messaging
 • Email
@@ -314,17 +314,15 @@ Distance is never an obstacle — I've worked with clients from all over the wor
 
 Click "Projects" in the top menu or scroll down on the homepage to see featured work including:
 • 💪 Elev8Fitness Gym Website
-• 🛒 E-commerce Fashion Store
+• 🛒 E-commerce websites
 • 🏢 Corporate Business Websites
 • 📸 Creative Portfolio Sites
 
 Each project showcases different skills and industries!`,
   
-  about: `I'm **Hamza Sokkar**, a passionate web developer based in Egypt! 
+  about: `I'm **Hamza Ibrahim Sokkar** (professionally known as **Hamza Sokkar**), a **Web Developer & Designer** based in **Cairo, Egypt**. I operate the independent web development and design brand **Sokkar.Dev**.
 
-With 3+ years of experience, I specialize in creating modern, high-performance websites that help businesses succeed online. I work remotely with clients worldwide and pride myself on clear communication and delivering exceptional results.
-
-Want to know more? Check out the About section on the homepage! 💬`,
+I create modern, high-performance websites for businesses and work remotely with clients worldwide. Want to know more? Check out the About section on the homepage! 💬`,
   
   reviews: `You can find client testimonials on the homepage! 
 
